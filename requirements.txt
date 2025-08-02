@@ -1,0 +1,14 @@
+fastapi
+pydantic
+uvicorn
+motor
+python-dotenv
+python-jose[cryptography]
+bcrypt
+passlib[bcrypt]
+python-multipart
+PyPDF2
+langchain
+langchain-google-genai
+faiss-cpu
+langchain-community
